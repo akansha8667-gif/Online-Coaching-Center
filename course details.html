@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details - Online Coaching Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Online Coaching Center</h1>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/fees">Fees</a></li>
+        <li><a href="/login">Login</a></li>
+        <li><a href="/register">Register</a></li>
+        <li id="profileLink" style="display: none;"><a href="/student-details">My Profile</a></li>
+        <li><button id="logoutBtn" style="display: none;">Logout</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="courseDetailsContainer">
+    <div id="courseDetails" class="course-detail-wrapper">
+      <!-- Course details loaded dynamically -->
+    </div>
+    <div id="reviewsSection" class="reviews-wrapper">
+      <h3>Student Reviews</h3>
+      <div id="reviewsList">
+        <!-- Reviews loaded dynamically -->
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2023 Online Coaching Center. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Details - Online Coaching Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Online Coaching Center</h1>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/fees">Fees</a></li>
+        <li><a href="/login">Login</a></li>
+        <li><a href="/register">Register</a></li>
+        <li id="profileLink"><a href="/student-details">My Profile</a></li>
+        <li><button id="logoutBtn">Logout</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="studentDetailsContainer">
+    <div id="profileSection" class="profile-card">
+      <h2>My Profile</h2>
+      <div id="profileInfo">
+        <!-- Profile info loaded dynamically -->
+      </div>
+      <button id="editProfileBtn" class="btn">Edit Profile</button>
+      <div id="editProfileForm" style="display: none;">
+        <form id="profileForm">
+          <label for="editUsername">Username:</label>
+          <input type="text" id="editUsername" required>
+          <label for="editEmail">Email:</label>
+          <input type="email" id="editEmail" required>
+          <button type="submit" class="btn">Save Changes</button>
+          <button type="button" id="cancelEdit" class="btn secondary">Cancel</button>
+        </form>
+      </div>
+    </div>
+    <div id="enrolledCoursesSection" class="courses-card">
+      <h3>Enrolled Courses</h3>
+      <div id="enrolledCourses">
+        <!-- Enrolled courses loaded dynamically -->
+      </div>
+    </div>
+    <div id="paymentHistorySection" class="payments-card">
+      <h3>Payment History</h3>
+      <div id="paymentHistory">
+        <!-- Payment history loaded dynamically -->
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2023 Online Coaching Center. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
